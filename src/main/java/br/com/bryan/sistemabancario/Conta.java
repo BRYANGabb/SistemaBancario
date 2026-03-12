@@ -1,14 +1,17 @@
 
 package br.com.bryan.sistemabancario;
 
+import java.util.Random;
+
 public class Conta {
     private int numeroConta;
     private double saldo;
     private Cliente titular;
 
-    public Conta(int numeroConta, double saldo, Cliente titular) {
-        this.numeroConta = numeroConta;
-        this.saldo = saldo;
+    public Conta(Cliente titular) {
+        Random gerador = new Random();
+        numeroConta = gerador.nextInt(10000);
+        this.saldo = 0;
         this.titular = titular;
     }
 

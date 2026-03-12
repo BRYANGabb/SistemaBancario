@@ -33,4 +33,13 @@ public class Banco {
             System.out.println("Transfência Inválida");
         }
     }
+    
+    public Conta encontrarConta(int numeroConta){
+        for(Conta conta: contas){
+            if(conta.getNumeroConta() == numeroConta){
+                return conta;
+            }
+        }
+        return null;
+    }
 }
