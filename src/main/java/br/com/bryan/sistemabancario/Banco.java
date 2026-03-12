@@ -23,4 +23,14 @@ public class Banco {
     public void adicionarConta(Conta conta){
         contas.add(conta);
     }
+    
+    public void transferencia(Conta contaOrigem, Conta contaDestino, double valor){
+        if (contaOrigem.getSaldo() >= valor){
+            contaOrigem.sacar(valor);
+            contaDestino.depositar(valor);
+            System.out.println("Transfência Concluída");
+        } else{
+            System.out.println("Transfência Inválida");
+        }
+    }
 }
