@@ -43,6 +43,7 @@ public class Conta {
         if(valor > 0){
             if(this.getSaldo() >= valor){
                 this.setSaldo(this.saldo - valor);
+                System.out.println("Saque realizado");
             } else {
                 System.out.println("Saldo Insuficiente");
             }
@@ -54,6 +55,7 @@ public class Conta {
     public void depositar(double valor){
         if(valor > 0){
             this.setSaldo(this.saldo + valor);
+            System.out.println("Deposito realizado");
         } else{
             System.out.println("Saldo Insuficiente");
         }
@@ -61,7 +63,7 @@ public class Conta {
 
     @Override
     public String toString() {
-        return "Conta{" + "numeroConta=" + numeroConta + ", saldo=" + saldo + ", titular=" + titular.getNome() + '}';
+        return "Titular: " + titular.getNome() + "\nNúmero Conta: " + numeroConta + "\nSaldo: " + saldo;
     }
     
     

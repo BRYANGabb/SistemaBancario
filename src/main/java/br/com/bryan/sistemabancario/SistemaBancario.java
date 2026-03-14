@@ -39,8 +39,13 @@ public class SistemaBancario {
                     String cpf = ler.nextLine();
 
                     Cliente cliente = new Cliente(nome, cpf);
-                    
+
                     Conta conta = new Conta(cliente);
+
+                    System.out.printf("\n=======================\n");
+                    System.out.println(conta.toString());
+                    System.out.println("=======================");
+
                     banco.adicionarConta(conta);
                     break;
                 case 2:
@@ -53,7 +58,7 @@ public class SistemaBancario {
                     if(contaEncontrada == null){
                         System.out.println("Conta não encontrada");
                     } else{
-                        System.out.println("Valor do deposito: R$ ");
+                        System.out.print("Valor do deposito: R$ ");
                         valor = ler.nextDouble();
                         ler.nextLine();
                         
