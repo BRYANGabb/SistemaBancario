@@ -42,9 +42,9 @@ public class SistemaBancario {
 
                     Conta conta = new Conta(cliente);
 
-                    System.out.printf("\n=======================\n");
+                    System.out.printf("\n======= DADOS ======\n");
                     System.out.println(conta.toString());
-                    System.out.println("=======================");
+                    System.out.println("====================");
 
                     banco.adicionarConta(conta);
                     break;

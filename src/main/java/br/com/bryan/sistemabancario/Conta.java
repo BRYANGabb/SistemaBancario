@@ -19,7 +19,7 @@ public class Conta {
         return numeroConta;
     }
 
-    public void setNumeroConta(int numeroConta) {
+    private void setNumeroConta(int numeroConta) {
         this.numeroConta = numeroConta;
     }
 
@@ -27,7 +27,7 @@ public class Conta {
         return saldo;
     }
 
-    public void setSaldo(double saldo) {
+    private void setSaldo(double saldo) {
         this.saldo = saldo;
     }
 
@@ -35,7 +35,7 @@ public class Conta {
         return titular;
     }
 
-    public void setTitular(Cliente titular) {
+    private void setTitular(Cliente titular) {
         this.titular = titular;
     }
     

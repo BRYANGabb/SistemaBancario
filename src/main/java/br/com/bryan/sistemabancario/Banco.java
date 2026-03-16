@@ -10,7 +10,7 @@ public class Banco {
         return contas;
     }
 
-    public void setContas(ArrayList<Conta> contas) {
+    private void setContas(ArrayList<Conta> contas) {
         this.contas = contas;
     }
     
